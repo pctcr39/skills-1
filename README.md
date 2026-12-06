@@ -27,6 +27,7 @@ Many skills in this repo are open source (Apache 2.0). We've also included the d
 - [./skills](./skills): Skill examples for Creative & Design, Development & Technical, Enterprise & Communication, and Document Skills
 - [./spec](./spec): The Agent Skills specification
 - [./template](./template): Skill template
+- [./curated](./curated/README.md): 25 curated open-source skills for UX/UI, research, diagrams and agent effectiveness (VIETERP), each with its upstream license and source
 
 # Try in Claude Code, Claude.ai, and the API
 

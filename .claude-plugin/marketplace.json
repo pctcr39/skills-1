@@ -40,8 +40,7 @@
         "./skills/web-artifacts-builder",
         "./skills/webapp-testing"
       ]
-    }
-    ,
+    },
     {
       "name": "claude-api",
       "description": "Claude API and SDK documentation skill for building LLM-powered applications",
@@ -67,6 +66,39 @@
       "strict": false,
       "skills": [
         "./skills/discernment-nudge"
+      ]
+    },
+    {
+      "name": "vieterp-curated-skills",
+      "description": "Curated open-source skills for UX/UI, research, diagrams/architecture and agent effectiveness (see curated/README.md for sources and licenses)",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./curated/agent-effectiveness/context-degradation",
+        "./curated/agent-effectiveness/context-fundamentals",
+        "./curated/agent-effectiveness/context-optimization",
+        "./curated/agent-effectiveness/evaluation",
+        "./curated/agent-effectiveness/filesystem-context",
+        "./curated/agent-effectiveness/memory-systems",
+        "./curated/agent-effectiveness/multi-agent-patterns",
+        "./curated/agent-effectiveness/tool-design",
+        "./curated/diagram-architecture/architecture",
+        "./curated/diagram-architecture/c4-architecture",
+        "./curated/diagram-architecture/database-schema-designer",
+        "./curated/diagram-architecture/draw-io",
+        "./curated/diagram-architecture/mermaid-diagrams",
+        "./curated/diagram-architecture/system-design",
+        "./curated/research/competitive-brief",
+        "./curated/research/requirements-clarity",
+        "./curated/research/research-synthesis",
+        "./curated/research/user-research",
+        "./curated/research/write-spec",
+        "./curated/ux-ui/accessibility-review",
+        "./curated/ux-ui/design-critique",
+        "./curated/ux-ui/design-handoff",
+        "./curated/ux-ui/design-system",
+        "./curated/ux-ui/ui-ux-pro-max",
+        "./curated/ux-ui/ux-copy"
       ]
     }
   ]
